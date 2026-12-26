@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         PokéBonk · 收集助手
 // @namespace    JonH.PokeBonk.Pocket
-// @version      0.3.4
+// @version      0.3.5
 // @author       Jon H
 // @homepageURL  https://jonh999999.github.io/pokebonk-shiny-explorer/plugin.html
 // @updateURL    https://jonh999999.github.io/pokebonk-shiny-explorer/downloads/PokeBonk-Pocket.meta.js

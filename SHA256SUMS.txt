@@ -1,3 +1,3 @@
-f3e650e853fc17a2e449f1467a57461a59ef2c8365baa90ad0988d5e1f0d49f6  PokeBonk-Pocket-v0.3.4-Chrome-Edge.zip
-cad6fe20e9f8b9e0b23ae65a5f2517aa575e4b0f0fb883aa53cdd8e2326c38cd  PokeBonk-Pocket-v0.3.4-Firefox-Android-unsigned.zip
-c55b37bcffeba669009bc5a58213d884d6a4a388cbeecc52d13ba0ab181f253a  PokeBonk-Pocket-v0.3.4-Tampermonkey.user.js
+c1bf7a4ad3abea23add3ea1f6e620389f317355368a4d167b4401ab1b1c4e7e9  PokeBonk-Pocket-v0.3.5-Chrome-Edge.zip
+6a92877910f243796ba2062558cac9395159bbef13528cf348175ca3079e26c5  PokeBonk-Pocket-v0.3.5-Firefox-Android-unsigned.zip
+266712d48041db0a9eef42e477cb22a79a00c9a1cc57dbb0bebcbde94c274aaf  PokeBonk-Pocket-v0.3.5-Tampermonkey.user.js

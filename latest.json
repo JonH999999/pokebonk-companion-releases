@@ -1,24 +1,24 @@
 {
   "product": "pokebonk-companion",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "changes": {
-    "version": "0.3.4",
+    "version": "0.3.5",
     "zh": [
-      "「随身图鉴」更名为「收集助手」，保留原有显示偏好。",
-      "在设置里复制网页收藏码，可带回普通异色、经典家族和最近捕获顺序。",
-      "网页版新增下载和更新页，提供电脑包、手机安装指引、篡改猴版及历次更新记录。"
+      "在设置里点「打开网页图鉴」，自动同步当前账号的普通异色、经典异色家族和捕获顺序，无需复制粘贴。",
+      "网页会清除地址栏中的收藏码，支持撤销。还没读到收藏或收藏为空时只打开图鉴，保留网页原有记录。",
+      "保留「复制收藏码」，方便跨设备同步。"
     ],
     "en": [
-      "Pocket Dex is now Collection Helper. Your display preferences stay the same.",
-      "Copy a web collection code in Setup to bring Shinies, Classic families and catch order to the atlas.",
-      "The atlas now hosts downloads, mobile instructions, userscript updates and release notes."
+      "Choose Open web guide in Setup to sync Shinies, Classic families and catch order in one click.",
+      "The guide clears the code from the address bar and offers Undo. An empty or unavailable collection leaves your web records intact.",
+      "Copy code is still available for other devices."
     ],
     "es": [
-      "La guía portátil ahora se llama Asistente de colección. Conserva tus ajustes de visualización.",
-      "Copia el código en Ajustes para llevar al atlas tus variocolores, familias clásicas y orden de captura.",
-      "El atlas ahora ofrece descargas, instrucciones para móviles, actualizaciones del script e historial."
+      "Pulsa Abrir guía web en Ajustes para sincronizar tus variocolores, familias clásicas y orden de captura.",
+      "La guía borra el código de la barra de direcciones y permite deshacer la sincronización. Si tu colección está vacía o aún no se ha leído, se conservan los datos de la web.",
+      "Puedes seguir copiando el código para usarlo en otro dispositivo."
     ]
   },
-  "desktopSha256": "e4745c52b378e9edb6418c24a5ffc81bb9f86aca0c100ed0981a6bb0c852f5a9",
+  "desktopSha256": "cc6560fd5bb5ca5760345408455580d2b06cee4e14277f5c26cd00a08a9f5e84",
   "release": "https://jonh999999.github.io/pokebonk-shiny-explorer/plugin.html"
 }
