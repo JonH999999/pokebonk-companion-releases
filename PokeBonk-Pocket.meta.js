@@ -1,0 +1,15 @@
+// ==UserScript==
+// @name         PokéBonk · 随身图鉴
+// @namespace    JonH.PokeBonk.Pocket
+// @version      0.3.2
+// @author       Jon H
+// @updateURL    https://raw.githubusercontent.com/JonH999999/pokebonk-companion-releases/main/PokeBonk-Pocket.meta.js
+// @downloadURL  https://raw.githubusercontent.com/JonH999999/pokebonk-companion-releases/main/PokeBonk-Pocket.user.js
+// @description  免费查缺异色、查看地图覆盖推荐、追踪未解锁目标及战斗数据。交流群：1128219845
+// @match        https://pokebonk.com/*
+// @match        https://www.pokebonk.com/*
+// @grant        none
+// @sandbox      raw
+// @noframes
+// @run-at       document-start
+// ==/UserScript==
