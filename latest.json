@@ -1,5 +1,27 @@
 {
   "product": "pokebonk-companion",
-  "version": "0.3.2",
-  "release": "https://github.com/JonH999999/pokebonk-companion-releases/releases/tag/v0.3.2"
+  "version": "0.3.3",
+  "changes": {
+    "version": "0.3.3",
+    "zh": [
+      "首次同步增加大厅刷新按钮，已在对局中时会提醒等本局结束。",
+      "地图推荐可点「全部地图」，合并查看缺少的目标。",
+      "暂停时拖动战斗浮窗右下角，字号跟着变化。",
+      "设置内可以直接下载安装包、查看更新记录。支持的电脑浏览器可选择原文件夹覆盖更新。"
+    ],
+    "en": [
+      "One-tap lobby refresh for initial sync, with a warning during runs.",
+      "See missing targets across all maps in the selected region.",
+      "Drag the bottom corner while paused to resize the HUD and text.",
+      "Direct downloads, update history and in-place updates on supported desktops."
+    ],
+    "es": [
+      "Recarga desde la sala al sincronizar por primera vez, sin interrumpir partidas.",
+      "Consulta los objetivos que faltan en todos los mapas de una región.",
+      "En pausa, arrastra la esquina para ajustar el panel y la letra.",
+      "Descargas directas, historial y actualización en la carpeta original en equipos compatibles."
+    ]
+  },
+  "desktopSha256": "3a7acfd7928f6ac4613439b27868f29c63105d1338a63192c3ebbff1d7c83d0d",
+  "release": "https://github.com/JonH999999/pokebonk-companion-releases/releases/tag/v0.3.3"
 }

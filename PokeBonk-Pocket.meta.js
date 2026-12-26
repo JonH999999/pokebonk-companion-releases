@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         PokéBonk · 随身图鉴
 // @namespace    JonH.PokeBonk.Pocket
-// @version      0.3.2
+// @version      0.3.3
 // @author       Jon H
 // @updateURL    https://raw.githubusercontent.com/JonH999999/pokebonk-companion-releases/main/PokeBonk-Pocket.meta.js
 // @downloadURL  https://raw.githubusercontent.com/JonH999999/pokebonk-companion-releases/main/PokeBonk-Pocket.user.js
